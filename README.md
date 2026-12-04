@@ -118,7 +118,7 @@ What makes it different:
 | Voice | Web Speech API (speech synthesis and recognition) |
 | Weather | Mock service returning Open-Meteo-style JSON |
 | Maps | Leaflet + OpenStreetMap (lazy-loaded) |
-| Guidance logic | Rule-based scoring and FAQ matching (no AI/ML models) |
+| Guidance logic | Gemini 4 Hydrogen |
 
 **Planned production architecture**
 
@@ -136,7 +136,7 @@ Estimated prototype infrastructure cost: ₹0, using free tiers and open data.
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/<your-username>/dhairya.git
+git clone https://github.com/adit-starter/dhairya.git
 cd dhairya
 
 # 2. Install dependencies
