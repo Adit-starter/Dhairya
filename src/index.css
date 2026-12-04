@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    font-family: "Noto Sans Devanagari", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    font-size: 18px;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #efece3;
+    color: #1c1917;
+  }
+
+  button,
+  a,
+  select,
+  input,
+  textarea {
+    font-family: inherit;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+.pt-safe {
+  padding-top: max(0.5rem, env(safe-area-inset-top));
+}
+
+/* Custom range slider for touch accessibility */
+input[type="range"].dhairya-range {
+  height: 12px;
+  accent-color: #166534;
+}
+
+input[type="range"].dhairya-range::-webkit-slider-thumb {
+  width: 28px;
+  height: 28px;
+}
+
+/* Leaflet map container rounded corners */
+.leaflet-container {
+  font-family: inherit;
+  border-radius: 1rem;
+  z-index: 1;
+}

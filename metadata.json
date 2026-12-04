@@ -1,0 +1,6 @@
+{
+  "name": "Dhairya",
+  "description": "Mobile-first agricultural guidance PWA for small and marginal farmers in Maharashtra, India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
